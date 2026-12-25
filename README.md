@@ -1,5 +1,6 @@
-
 # AI Resume & Job Matcher
+
+🚀 **[Live Application – Try It Here](https://ai-resume-job-matcher-i674epjysdfuz8vhpmbyrb.streamlit.app/)**
 
 An AI-powered resume analysis and job matching application built with Python, Streamlit, NLP, and Sentence Transformers.
 
@@ -57,7 +58,7 @@ AI-Resume-Job-Matcher/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/tejavasavialugu13/AI-Resume-Job-Matcher.git
 cd AI-Resume-Job-Matcher
 ```
 
